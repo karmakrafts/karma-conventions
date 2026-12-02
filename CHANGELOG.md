@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [1.23.0]
+
 ### Added
 
 - `KotlinWasmWasiTargetDsl.withWasmtime` extension for adding a default Wasmtime WASI target
